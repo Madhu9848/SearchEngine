@@ -1,0 +1,10 @@
+Java is a high-level, class-based, object-oriented programming language.
+Java was designed to have as few implementation dependencies as possible.
+Java applications are typically compiled to bytecode that can run on any Java Virtual Machine.
+The Java programming language was created by James Gosling at Sun Microsystems.
+Java is one of the most popular programming languages in the world.
+Object-oriented programming in Java uses classes and objects.
+Java supports multithreading which allows concurrent execution of two or more threads.
+Exception handling in Java is done using try, catch, and finally blocks.
+Java Collections Framework provides data structures like ArrayList, HashMap, and LinkedList.
+Java 8 introduced lambda expressions and the Stream API for functional programming.

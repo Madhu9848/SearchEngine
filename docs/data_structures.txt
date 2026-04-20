@@ -1,0 +1,10 @@
+Data structures are ways of organizing and storing data in a computer.
+Arrays are the simplest and most widely used data structure.
+A linked list is a linear data structure where elements are stored in nodes.
+Stack is a data structure that follows the Last In First Out principle.
+Queue is a data structure that follows the First In First Out principle.
+HashMap stores data in key-value pairs for fast lookup and retrieval.
+Binary search tree allows fast search, insertion, and deletion operations.
+Graphs are used to represent networks of connected nodes and edges.
+Sorting algorithms like quicksort and mergesort work on array data structures.
+HashMap and HashSet use hashing to achieve O(1) average time complexity.
